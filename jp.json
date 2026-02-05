@@ -1,0 +1,21 @@
+﻿{
+    "url":  "https://github.com/doubleapp/jp/releases/download/v1.0.5/jp-1.0.5.zip",
+    "description":  "Lightweight directory jumper for Windows CMD and PowerShell",
+    "bin":  [
+                "jp.bat"
+            ],
+    "version":  "1.0.5",
+    "post_install":  [
+                         "Write-Host \u0027JP Directory Jumper installed!\u0027 -ForegroundColor Green",
+                         "Write-Host \u0027Run: jp add \u003cname\u003e \u003cpath\u003e  to save a directory shortcut\u0027 -ForegroundColor Cyan",
+                         "Write-Host \u0027Run: jp \u003cname\u003e             to jump to it\u0027 -ForegroundColor Cyan"
+                     ],
+    "notes":  [
+                  "For PowerShell tab completion, run install-powershell.bat from the app directory.",
+                  "For CMD tab completion, install Clink: winget install chrisant996.clink"
+              ],
+    "license":  "Apache-2.0",
+    "homepage":  "https://github.com/doubleapp/jp",
+    "extract_dir":  "jp-1.0.5",
+    "hash":  "f96d7077c18697e8b5d051e4b82dda2ca8d8429d4793fa6ff270c8ce878d24a1"
+}
